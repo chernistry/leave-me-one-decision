@@ -132,7 +132,7 @@ schemaType: "BlogPosting"
 
 איך נצא מהוויכוח הזה עם משהו ביד?
 
-כבר היה לנו ויכוח דומה. הרצה של קובץ בדיקות אחד ארכה כשמונים שניות. כל מכונה שתקבל את הקובץ הזה תצטרך לחכות עד שההרצה תסתיים. הצעתי קודם לפצל אותו. לפי זמן הריצה או לפי קבוצות של בדיקות קרובות זו לזו, מבחינתי שתי השיטות היו בסדר, בתנאי שכל הבדיקות יישארו. המשתתף בחר בקבוצות והסביר למה.[^9]
+כבר היה לנו ויכוח דומה. הרצה של קובץ בדיקות אחד ארכה כשמונים שניות. כולנו נצטרך לחכות למכונה שתקבל את הקובץ הזה. הצעתי קודם לפצל אותו. לפי זמן הריצה או לפי קבוצות של בדיקות קרובות זו לזו, מבחינתי שתי השיטות היו בסדר, בתנאי שכל הבדיקות יישארו. המשתתף בחר בקבוצות והסביר למה.[^9]
 
 סיכמנו שאת מספר ה־workers שפועלים במקביל נשנה בנפרד. ביקשתי לפחות שתי הרצות לכל אפשרות, כולן באותו יום.[^9]
 
@@ -309,11 +309,11 @@ schemaType: "BlogPosting"
 
 [^13]: **מאין באה ההשערה.** הרעיון לבחור זוגות למיזוג ניסיוני לפי תחזית לקוח מתקציר המאמר. הבחירה לפי קבצים משותפים הוצעה במשימה בפרויקט. [ההצעה בפרויקט](https://github.com/sipyourdrink-ltd/bernstein/issues/3279) · [Owhadi-Kareshk, Nadi ו־Rubin, 2019](https://arxiv.org/abs/1907.06274)
 
-[^14]: **מה בא אחרי התיקון הראשון.** ההזמנה השנייה מובאת כאן כדוגמה. לפי המדריך של אחד הפרויקטים, אחרי ששלושה שינויים של אותו אדם מתקבלים בתחום מסוים, יש מקום להציע לו לקבל אחריות על התחום. הרשאות לא ניתנות אוטומטית. [התיקון המקורי](https://github.com/sipyourdrink-ltd/hireex/pull/127) · [ההצעה לקבל אחריות](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/CONTRIBUTING.md#L22-L95) · [איך נשלחת בקשה לסקירה](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/.github/workflows/area-steward-review.yml#L32-L75) · [אילו אישורים נחשבים](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/docs/governance/review-charter.md)
+[^14]: **מה בא אחרי התיקון הראשון.** ההזמנה השנייה מובאת כאן כדוגמה. לפי המדריך של אחד הפרויקטים, אחרי ששלושה שינויים של אותו אדם מתקבלים בתחום מסוים, יש מקום להציע לו לקבל אחריות על התחום. הרשאות לא ניתנות אוטומטית. [התיקון המקורי](https://github.com/sipyourdrink-ltd/hireex/pull/127) · [ההצעה לקבל אחריות](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/CONTRIBUTING.md#L22-L95) · [איך נשלחת בקשה לסקירה](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/.github/workflows/area-steward-review.yml#L32-L74) · [אילו אישורים נחשבים](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/docs/governance/review-charter.md)
 
 [^15]: **מי מוסמך להחליט.** חשוב להבחין בין שינוי בתיקון עצמו לבין העברת אותו תיקון לבסיס מעודכן. בדוק אילו דרישות חלות כרגע בפרויקט שלך על הגרסה הזאת של התיקון. [הכללים בזמן הכתיבה](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/docs/governance/review-charter.md) · [מה בודק תור המיזוג](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/CONTRIBUTING.md#L194-L205)
 
-[^16]: **מאיפה הגיע יום שישי.** נקודת המוצא היא תרגיל על דוח שהתעכב. המעטפות, התפקידים והמגבלות הומצאו לצורך התרגול. [תרגיל בהעברת אחריות](https://github.com/sipyourdrink-ltd/yople/blob/b3452b6ff403880c2d7323aa841db7d8dec4aee4/data/workflows/handover-rehearsal.json) · [דוגמה אמיתית לבקשת סקירה](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/.github/workflows/area-steward-review.yml#L32-L75)
+[^16]: **מאיפה הגיע יום שישי.** נקודת המוצא היא תרגיל על דוח שהתעכב. המעטפות, התפקידים והמגבלות הומצאו לצורך התרגול. [תרגיל בהעברת אחריות](https://github.com/sipyourdrink-ltd/yople/blob/b3452b6ff403880c2d7323aa841db7d8dec4aee4/data/workflows/handover-rehearsal.json) · [דוגמה אמיתית לבקשת סקירה](https://github.com/sipyourdrink-ltd/bernstein/blob/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/.github/workflows/area-steward-review.yml#L32-L74)
 
 [^17]: **על מה מבוססות ההחלטות.** שתי ההחלטות תלויות בכללים המומצאים של יום שישי הזה. בודקים בנפרד אם התיעוד מוכן ואם אפשר לפרסם את החבילה. [ניתוח התרגיל המקורי](https://github.com/sipyourdrink-ltd/yople/blob/b3452b6ff403880c2d7323aa841db7d8dec4aee4/data/answers/handover-rehearsal.json)
 
