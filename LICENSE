@@ -1,0 +1,17 @@
+Copyright 2026 Alex Chernysh.
+
+Original text in README.md, en.md, ru.md and he.md is licensed under
+Creative Commons Attribution 4.0 International (LICENSES/CC-BY-4.0.txt).
+Attribute Alex Chernysh, link to this repository and the license, and
+identify your changes as the license requires.
+
+Original test_editions.py and .github/workflows/check.yml are licensed under
+the Apache License, Version 2.0 (LICENSES/Apache-2.0.txt).
+
+Illustrations under illustrations/ are excluded from these grants and remain
+reserved pending an explicit artwork license. Source credits describe
+provenance; provenance alone is not a reuse grant. Quotations,
+third-party material, names and referenced works retain their own rights.
+Links to source material do not relicense that material.
+
+No trademark, publicity, endorsement or private-conversation rights are granted.

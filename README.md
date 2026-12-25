@@ -25,3 +25,7 @@ Tell me which passage you tried, what you expected and what happened. You can [o
 The three Markdown files are the source. Each contains the same illustrations, exercise and numbered sources. For a translation fix, edit the language you know. For a factual correction, point to a public source and mention which other versions need the same change.
 
 Alex Chernysh
+
+## License
+
+The original prose is [CC-BY-4.0](LICENSES/CC-BY-4.0.txt); test and automation code is [Apache-2.0](LICENSES/Apache-2.0.txt). Illustrations and third-party material are outside those grants. See [LICENSE](LICENSE) for exact paths and attribution.
